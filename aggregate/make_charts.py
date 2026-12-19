@@ -577,12 +577,12 @@ def chart_cumulative_peaks():
     pw = (W - lab - 60) / 2.0 - 20
     H = y0 + rowh * len(spec) + 108
     s = Svg(W, H)
-    s.text(20, 28, "Over the whole boom, AI's debt is about 7 times its revenue; earlier booms were at 0.1 to 0.9 times", 17, TEXT, weight="600")
-    s.text(20, 48, "At each bubble's break or peak year; AI at the latest date. Central estimate (dot) and low to high range (bar).", 12, TEXT2)
+    s.text(20, 28, "Debt raised during the boom, against revenue earned during the boom (left) and in one year (right)", 17, TEXT, weight="600")
+    s.text(20, 48, "Left: AI about 7x, earlier booms 0.06 to 0.9x. Right: AI about 9.5x, earlier booms 0.2 to 2.9x. At each break or peak year; AI latest. Dot = central, bar = range.", 12, TEXT2)
     dot_range_panel(s, lab, y0, pw, rowh, a, 12.0, (0, 2, 4, 6, 8, 10, 12),
-                    "Cumulative debt / cumulative revenue since the boom start")
+                    "Debt raised in the boom / ALL revenue earned in the boom")
     dot_range_panel(s, lab + pw + 60, y0, pw, rowh, b, 16.0, (0, 4, 8, 12, 16),
-                    "Cumulative debt / that year's revenue")
+                    "Debt raised in the boom / revenue of that ONE year")
     s.text(20, H - 60, "Cumulative debt is net (change in debt outstanding) for the earlier bubbles and gross issuance since November 2022 for AI, which overstates net debt. AI revenue is", 11, TEXT2)
     s.text(20, H - 44, "estimated in both rows; the British, utilities and shale debt figures rest on an estimated pre-boom stock; 43% of US railroad revenue to 1873 is estimated.", 11, TEXT2)
     s.text(20, H - 28, "Earlier industries had revenue before their boom began; AI started near zero. Ranges are conservative interval arithmetic, not confidence intervals.", 11, TEXT2)

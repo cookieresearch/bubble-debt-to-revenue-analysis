@@ -7,6 +7,10 @@
 >
 > Suggested topics: `financial-history` `bubbles` `ai` `data-centers` `debt` `economic-history` `railway-mania` `dot-com` `telecom` `shale` `research`
 
+![Figure 7: cumulative debt against cumulative revenue at each bubble's break, and AI at the latest date](aggregate/charts/figure7_cumulative_at_peak.svg)
+
+*Figure 7 of the report. Over its whole boom, AI has borrowed about 7 times what it has earned so far; the earlier bubbles were at 0.06 to 0.9 times when they broke. An HTML version of the full report is in [`html/`](html/index.html).*
+
 ## 1. What this is
 
 A research project that puts six investment bubbles on one scale: debt raised (and total capital raised) against the revenue the new industry actually generated, per year and cumulatively. The purpose is to judge where the current AI buildout stands: whether it looks like the earlier infrastructure bubbles and, if so, where it is on the timeline towards a break.

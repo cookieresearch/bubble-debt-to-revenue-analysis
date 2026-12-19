@@ -1,6 +1,48 @@
 # AI borrows far ahead of its revenue
 
+<a id="abstract"></a>
+
+## Abstract
+
 > **Purpose of this analysis.** To find out where the current AI buildout stands: is it a bubble like the ones seen in earlier infrastructure buildouts, and if so, where is it on the timeline towards a bust? The data-based answer is in [section 13, Where the AI buildout stands](#section-13), at the end of the report.
+
+This report compares the debt raised to finance six company-based investment bubbles with the revenue those industries produced: British railways (1840s), US railroads (1865–1895), US electric utilities and radio (1920s), telecom and dot-com (1996–2002), US shale (2010–2016) and the AI data-centre buildout (2023–2026). The data are year-by-year figures from published sources, each with a low–high range, and off-balance-sheet debt is kept as a separate line.
+
+AI carries more debt relative to its revenue than any earlier bubble did at its peak. Public debt outstanding is about 6.2 times annualised AI revenue (range 3.9–13.3), against 3 to 5 times for railways and utilities. Over the whole boom AI has borrowed about 7 times what it has earned (3.5–10.5), against 0.06 to 0.9 times in the earlier cases. Two things differ from every earlier bubble: AI's ratios are falling, because revenue started near zero and is multiplying, and much of the debt is owed by companies with large income from other business.
+
+On how it is financed, the AI buildout resembles the late boom phase of the earlier bubbles, before any break. New financing is still accelerating; in the earlier cases the break came zero to three years after financing peaked. The level of debt to revenue did not predict the earlier busts. Revenue falling short of what the financing assumed did, and that has not been observed for AI. The findings depend on how AI revenue is defined and on estimates documented in each bubble's folder. This is not a forecast.
+
+<a id="key-figures"></a>
+
+## Key figures
+
+**The answer in two figures.** Figure 7 answers "is it like the earlier bubbles?": over its whole boom, AI has borrowed about 7 times what it has earned so far, against 0.06 to 0.9 times for the earlier bubbles at their break. Figure 4 answers "where is it on the timeline?": the earlier bubbles broke within zero to three years of their financing peak, and AI has not yet had one. Both figures are shown again, with their tables and caveats, in sections 14.2 and 13.2.
+
+![Cumulative debt against cumulative revenue at each bubble's break, and AI at the latest date](aggregate/charts/figure7_cumulative_at_peak.svg)
+
+**Figure 7.** Cumulative debt over cumulative revenue, and over that year's revenue, at each bubble's break or peak year; AI at the latest date. Repeated from section 14.2.
+
+The report uses three debt-to-revenue ratios, and they give different numbers for the same bubble. British railways in 1847, for example, are 0.91x, 2.9x or 4.8x depending on which is meant (Table 50):
+
+<a id="table-50"></a>
+
+**Table 50.** The three debt-to-revenue ratios used in this report, with British railways and AI as examples
+
+| Ratio | Debt counted | Divided by | British railways 1847 | AI 2026 | Where |
+|---|---|---|---|---|---|
+| Debt raised in the boom over all revenue earned in the boom | New debt since the boom began | Revenue summed over the same years | 0.91x | 6.9x | Figure 7 (left), Figure 6 |
+| Debt raised in the boom over one year's revenue | New debt since the boom began | Revenue of the break year only | 2.9x | 9.5x | Figure 7 (right) |
+| Debt outstanding over one year's revenue | All debt owed, including debt from before the boom | Revenue of that year only | 4.8x | 6.2x | Figure 1, Tables 2–3 |
+
+AI is highest on all three. The gap is widest on the first because the earlier industries were already earning revenue when their boom began, and AI started near zero.
+
+![Earlier bubbles lined up on their financing peak, with AI below on the same scale](aggregate/charts/figure4_timeline_by_bubble.svg)
+
+**Figure 4.** Earlier bubbles lined up on their financing peak, with AI below on the same scale. Repeated from section 13.2.
+
+<a id="summary"></a>
+
+## Summary of findings
 
 Measured against the revenue it has produced so far, the AI and data-centre buildout carries more debt than any of the five earlier company-based bubbles examined here did at their peaks, and it is adding debt several times faster relative to revenue than any of them did. Public "advanced computing" debt outstanding (more than **$1,100bn** per the Federal Reserve, range 900–1,600) is about **6.2 times** (3.9–13.3) Menlo Ventures' September 2026 annualised enterprise AI spend of **$176.8bn** (120–230). The equivalent debt-to-annual-revenue ratios at earlier peaks (Tables 2 and 3) were 4.8x (4.5–5.4) for British railways in 1847, 3.5–4.3x for US railroads in 1873–1893, 3.0x (2.7–3.4) for US electric utilities in 1927 and 5.3x (4.1–6.9) in 1932 once the holding-company layer is added, 1.75x (1.54–2.19) for US telecom in 2001 (notes and bonds of all US telecom corporations on IRS tax-return balance sheets, up from 0.84x in 1995), and 0.8–1.0x for US shale in 2014. The gap is wider in the yearly flows: AI debt raised in January–October 2026 is **3.9 times** (2.0–7.1) annualised revenue, against peak-year maxima of roughly 0.6–0.8 times for US railroads and 1920s utilities and 0.42 times (0.33–0.55) for US telecom in 1999 and 2000. Three qualifications matter as much as the headline. The AI ratios are falling quickly (debt raised over revenue was about 76x in 2023, 24x in 2024, 12x in 2025; Table 25) because revenue is growing roughly fivefold a year. The denominator decides the answer (Table 28; section 7.4): on calendar-2026 revenue (researchers' estimate, $90–130bn) the stock ratio is 10x (6.9–17.8), while on the hyperscalers' total company revenue (about $2.0tn, RBC) it is about 0.55x; and the historical ratios use whole-industry revenue, which flatters them (US telecom's net new debt of 1996–2001 against "new" revenue alone was about 13x; Table 4). Off-balance-sheet obligations are very large but mostly not debt: seven large firms carry **$3,087bn** (2,650–3,700) of undiscounted leases and commitments beside $879bn of debt (Table 26). On total financing rather than debt, AI is less exceptional: 2026 capex is 4.5x (3.0–7.8) revenue, close to the 4.8–5.0x that British railways raised in 1846–47, most of it equity. Every range in this report is conservative interval arithmetic from the researchers' low/high values, not a statistical confidence interval.
 
@@ -12,6 +54,9 @@ Every section, figure and table has an id. Refer to them as "section 13.2", "Fig
 
 **Sections**
 
+- [Abstract](#abstract)
+- [Key figures](#key-figures)
+- [Summary of findings](#summary)
 - [1. AI's debt ratios top every earlier peak; its total-capital ratios do not](#section-1)
   - [1.1 How the comparison is built](#section-1-1)
   - [1.2 Headline amounts](#section-1-2)
@@ -112,6 +157,7 @@ Every section, figure and table has an id. Refer to them as "section 13.2", "Fig
 - [Table 47](#table-47): AI 2023–2026 on composite calendar-year revenue, USD billion: cumulative debt against cumulative revenue, central (low–high)
 - [Table 48](#table-48): AI 2023–2026 on Menlo's run-rate converted to calendar-year revenue, USD billion: cumulative debt against cumulative revenue, central (low–high)
 - [Table 49](#table-49): Memo: cumulative debt against cumulative revenue above the pre-boom level, central (low–high)
+- [Table 50](#table-50): The three debt-to-revenue ratios used in this report, with British railways and AI as examples (in Key figures, at the top)
 
 <a id="section-1"></a>
 

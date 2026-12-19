@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 554" width="1180" height="554" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1180" height="554" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Against GDP, the AI buildout is mid-sized; what is small is the revenue it earns so far</text>
+<text x="20.0" y="48.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Percent of that year's national GDP. Central estimate (dot) and low to high range (bar). Each panel has its own scale.</text>
+<text x="200.0" y="96.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Investment in ONE year (the peak), % of GDP</text>
+<line x1="200.0" y1="122.0" x2="200.0" y2="446.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="butt"/>
+<text x="200.0" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0%</text>
+<line x1="249.1" y1="122.0" x2="249.1" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="249.1" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">2%</text>
+<line x1="298.1" y1="122.0" x2="298.1" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="298.1" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">4%</text>
+<line x1="347.2" y1="122.0" x2="347.2" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="347.2" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">6%</text>
+<line x1="396.3" y1="122.0" x2="396.3" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="396.3" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">8%</text>
+<line x1="445.3" y1="122.0" x2="445.3" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="445.3" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">10%</text>
+<text x="190.0" y="144.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">AI, 2026</text>
+<line x1="251.6" y1="140.0" x2="271.8" y2="140.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="260.6" cy="140.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="281.8" y="144.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">2.5%</text>
+<text x="190.0" y="180.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">British railways, 1847</text>
+<line x1="337.8" y1="176.0" x2="427.8" y2="176.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="378.3" cy="176.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="327.8" y="180.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">7.3%</text>
+<text x="190.0" y="216.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">US railroads, first wave, 1873</text>
+<line x1="279.4" y1="212.0" x2="408.0" y2="212.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="371.6" cy="212.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="269.4" y="216.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">7.0%</text>
+<text x="190.0" y="252.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">US railroads, second wave, 1881</text>
+<line x1="280.8" y1="248.0" x2="422.2" y2="248.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="380.6" cy="248.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="270.8" y="252.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">7.4%</text>
+<text x="190.0" y="288.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">US electric utilities, 1930</text>
+<line x1="259.8" y1="284.0" x2="272.0" y2="284.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="264.2" cy="284.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="282.0" y="288.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">2.6%</text>
+<text x="190.0" y="324.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">US telecom, 2000</text>
+<line x1="225.0" y1="320.0" x2="228.5" y2="320.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="227.1" cy="320.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="238.5" y="324.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">1.1%</text>
+<text x="190.0" y="360.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">US dot-com, 2000</text>
+<line x1="214.6" y1="356.0" x2="235.8" y2="356.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="229.5" cy="356.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="245.8" y="360.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">1.2%</text>
+<text x="190.0" y="396.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">US shale, 2012</text>
+<line x1="213.3" y1="392.0" x2="214.2" y2="392.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="213.7" cy="392.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="224.2" y="396.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.56%</text>
+<text x="190.0" y="432.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Radio (RCA)</text>
+<text x="206.0" y="432.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">no investment series</text>
+<text x="537.3" y="96.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Debt raised over the whole boom, % of one year's GDP</text>
+<line x1="537.3" y1="122.0" x2="537.3" y2="446.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="butt"/>
+<text x="537.3" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0%</text>
+<line x1="598.7" y1="122.0" x2="598.7" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="598.7" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">5%</text>
+<line x1="660.0" y1="122.0" x2="660.0" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="660.0" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">10%</text>
+<line x1="721.3" y1="122.0" x2="721.3" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="721.3" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">15%</text>
+<line x1="782.7" y1="122.0" x2="782.7" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="782.7" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">20%</text>
+<text x="527.3" y="144.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">2026 (latest)</text>
+<line x1="573.2" y1="140.0" x2="605.5" y2="140.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="592.0" cy="140.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="615.5" y="144.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">4.5%</text>
+<text x="527.3" y="180.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">1847</text>
+<line x1="575.7" y1="176.0" x2="609.3" y2="176.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="588.0" cy="176.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="619.3" y="180.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">4.1%</text>
+<text x="527.3" y="216.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">1873</text>
+<line x1="657.7" y1="212.0" x2="771.8" y2="212.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="732.3" cy="212.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="647.7" y="216.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">15.9%</text>
+<text x="527.3" y="252.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">1884</text>
+<line x1="623.6" y1="248.0" x2="730.0" y2="248.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="676.3" cy="248.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="740.0" y="252.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">11.3%</text>
+<text x="527.3" y="288.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">1931</text>
+<line x1="598.5" y1="284.0" x2="624.9" y2="284.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="611.6" cy="284.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="634.9" y="288.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">6.1%</text>
+<text x="527.3" y="324.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">2001</text>
+<line x1="570.4" y1="320.0" x2="592.4" y2="320.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="580.1" cy="320.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="602.4" y="324.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">3.5%</text>
+<text x="527.3" y="360.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">2000</text>
+<line x1="537.3" y1="356.0" x2="537.3" y2="356.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="537.3" cy="356.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="547.3" y="360.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.00%</text>
+<text x="527.3" y="396.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">2014</text>
+<line x1="539.7" y1="392.0" x2="544.2" y2="392.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="540.8" cy="392.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="554.2" y="396.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.29%</text>
+<text x="527.3" y="432.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">1929</text>
+<line x1="537.7" y1="428.0" x2="537.8" y2="428.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="537.7" cy="428.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="547.8" y="432.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.03%</text>
+<text x="874.7" y="96.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Industry revenue, % of GDP</text>
+<line x1="874.7" y1="122.0" x2="874.7" y2="446.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="butt"/>
+<text x="874.7" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0%</text>
+<line x1="936.0" y1="122.0" x2="936.0" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="936.0" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">2%</text>
+<line x1="997.3" y1="122.0" x2="997.3" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="997.3" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">4%</text>
+<line x1="1058.7" y1="122.0" x2="1058.7" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="1058.7" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">6%</text>
+<line x1="1120.0" y1="122.0" x2="1120.0" y2="446.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="1120.0" y="461.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">8%</text>
+<line x1="886.4" y1="140.0" x2="891.8" y2="140.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="889.1" cy="140.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="901.8" y="144.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.47%</text>
+<line x1="913.2" y1="176.0" x2="924.6" y2="176.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="917.9" cy="176.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="934.6" y="180.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">1.4%</text>
+<line x1="1030.6" y1="212.0" x2="1091.3" y2="212.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1055.2" cy="212.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="1020.6" y="216.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">5.9%</text>
+<line x1="1044.6" y1="248.0" x2="1099.9" y2="248.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1071.5" cy="248.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="1034.6" y="252.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">6.4%</text>
+<line x1="947.0" y1="284.0" x2="957.1" y2="284.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="951.9" cy="284.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="967.1" y="288.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">2.5%</text>
+<line x1="957.8" y1="320.0" x2="964.8" y2="320.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="962.1" cy="320.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="974.8" y="324.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">2.9%</text>
+<line x1="883.5" y1="356.0" x2="891.7" y2="356.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="885.2" cy="356.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="901.7" y="360.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.34%</text>
+<line x1="898.6" y1="392.0" x2="900.0" y2="392.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="899.3" cy="392.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="910.0" y="396.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.80%</text>
+<line x1="879.9" y1="428.0" x2="880.3" y2="428.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="880.1" cy="428.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="890.3" y="432.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.18%</text>
+<text x="527.3" y="114.0" font-size="10" fill="#666666" text-anchor="end" font-weight="400">at break year</text>
+<text x="20.0" y="494.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Left: highest year of the boom. Middle and right: at each bubble's break year (the year beside each dot); AI at the latest date, 2026.</text>
+<text x="20.0" y="510.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Investment is capital spending where available, otherwise capital raised: US railroads at par value (upper bound), utilities all public utilities, shale 29 producers only,</text>
+<text x="20.0" y="526.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">AI five hyperscalers worldwide over US GDP. AI debt is gross issuance since November 2022; AI revenue is the composite calendar-year estimate; 2026 GDP is an estimate.</text>
+<text x="20.0" y="542.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Source: aggregate/scale_by_year.csv, built by aggregate/compute_scale.py from each folder's data.csv (nominal GDP rows).</text>
+<text x="1160.0" y="28.0" font-size="13" fill="#666666" text-anchor="end" font-weight="600">Figure 8</text>
+</svg>

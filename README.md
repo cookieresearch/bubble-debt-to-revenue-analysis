@@ -36,6 +36,7 @@ The sections most readers want:
 - **Section 1:** the cross-bubble comparison at each peak and bust.
 - **Section 7:** the AI case in depth, including off-balance-sheet obligations and how the answer changes with the revenue definition.
 - **Section 14:** cumulative debt against cumulative revenue over the life of each boom.
+- **Section 15:** how big each buildout was against GDP.
 
 ## 3. Headline findings
 
@@ -47,6 +48,7 @@ Figures are central estimates; the report gives a low–high range for each.
 - **The level of the ratio did not predict the busts.** Shale failed at about 1x when revenue halved; British railways at about 5x were an equity wipe-out with interest still covered. What broke each one was revenue falling short of what the financing assumed.
 - **On the timeline, AI is late in the boom phase and before any break.** New financing is still accelerating, the shift to debt and off-balance-sheet structures is a late-boom feature, and 2026 is the fourth year, the age at which several earlier booms peaked.
 - **The revenue definition decides how extreme AI looks.** Against AI-attributable revenue the debt ratio is 5–10x; against the total revenue of the large technology companies that owe much of the debt it is about 0.55x.
+- **Against GDP the AI buildout is mid-sized; its revenue is what is small.** Investment was about 2.5% of GDP in 2026, a third of the railway peaks and about twice telecom's. AI revenue is about 0.5% of GDP, against 1.4% to 6% for the earlier industries at their break.
 
 This is a description of how the buildout is financed relative to past cases. It is not a forecast and not investment advice.
 
@@ -58,6 +60,7 @@ This is a description of how the buildout is financed relative to past cases. It
 ├── README.md
 ├── aggregate/
 │   ├── compute_ratios.py                Builds every ratio and range from the six data files
+│   ├── compute_scale.py                 Financing, debt and revenue as a share of GDP
 │   ├── make_charts.py                   Draws the report's figures as SVG
 │   ├── cumulative_lib.py                Shared helper for the per-folder cumulative builds
 │   ├── build_html.py                    Builds html/index.html from the report
@@ -65,7 +68,7 @@ This is a description of how the buildout is financed relative to past cases. It
 │   ├── peak_summary.csv                 Ratios at each peak, bust and sensitivity case
 │   ├── cumulative_by_year.csv           Cumulative debt and revenue per boom year
 │   ├── report_tables.md                 The same numbers as Markdown tables
-│   └── charts/                          figure1_… to figure7_….svg
+│   └── charts/                          figure1_… to figure8_….svg
 ├── html/
 │   └── index.html                       The report as one self-contained web page
 ├── 00-prior-work/
@@ -104,6 +107,10 @@ Python 3.8 or later, standard library only.
 
 ```bash
 python3 aggregate/compute_ratios.py
+```
+
+```bash
+python3 aggregate/compute_scale.py
 ```
 
 ```bash

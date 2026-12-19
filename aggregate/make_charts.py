@@ -274,7 +274,7 @@ def chart_ai_absolute():
 
 
 # ---------------------------------------------------------------- dot-and-range helper
-def dot_range_panel(s, x0, y0, pw, rowh, items, vmax, ticks, title, band=None):
+def dot_range_panel(s, x0, y0, pw, rowh, items, vmax, ticks, title, band=None, suffix="x", missing="no yearly figure"):
     """items: list of (label, value, low, high, highlight)."""
     ph = rowh * len(items)
 
@@ -287,25 +287,25 @@ def dot_range_panel(s, x0, y0, pw, rowh, items, vmax, ticks, title, band=None):
         s.text((X(band[0]) + X(band[1])) / 2.0, y0 + ph + 30, band[2], 11, TEXT2, "middle")
     for t in ticks:
         s.line(X(t), y0, X(t), y0 + ph, GRID if t else "#bdbdbd", 1)
-        s.text(X(t), y0 + ph + 15, "%gx" % t, 11, TEXT2, "middle")
+        s.text(X(t), y0 + ph + 15, ("%g" % t) + suffix, 11, TEXT2, "middle")
     for i, (label, v, lo, hi, hl) in enumerate(items):
         cy = y0 + rowh * (i + 0.5)
         color = BLUE if hl else GREY
         if label:
             s.text(x0 - 10, cy + 4, label, 12, TEXT, "end", "600" if hl else "400")
         if v is None:
-            s.text(x0 + 6, cy + 4, "no yearly figure", 11, TEXT2)
+            s.text(x0 + 6, cy + 4, missing, 11, TEXT2)
             continue
         if lo is not None and hi is not None:
             s.line(X(lo), cy, X(hi), cy, color, 3, cap="round")
             if hi > vmax:
-                s.text(x0 + pw + 4, cy - 8, "to %sx" % fmt(hi), 10, TEXT2, "end")
+                s.text(x0 + pw + 4, cy - 8, "to %s%s" % (fmt(hi), suffix), 10, TEXT2, "end")
         s.circle(X(v), cy, 6, color)
         lx = X(hi if hi is not None else v)
         if lx + 46 > x0 + pw:
-            s.text(X(lo if lo is not None else v) - 10, cy + 4, fmt(v) + "x", 12, TEXT, "end", "600")
+            s.text(X(lo if lo is not None else v) - 10, cy + 4, fmt(v) + suffix, 12, TEXT, "end", "600")
         else:
-            s.text(lx + 10, cy + 4, fmt(v) + "x", 12, TEXT, "start", "600")
+            s.text(lx + 10, cy + 4, fmt(v) + suffix, 12, TEXT, "start", "600")
     return ph
 
 
@@ -591,6 +591,51 @@ def chart_cumulative_peaks():
     s.save("figure7_cumulative_at_peak.svg")
 
 
+# ---------------------------------------------------------------- figure 8: size against GDP
+SCALE = load("scale_by_year.csv") if os.path.exists(os.path.join(HERE, "scale_by_year.csv")) else []
+
+
+def chart_scale():
+    order = ["AI and data centres", "British railways", "US railroads, first wave", "US railroads, second wave",
+             "US electric utilities", "US telecom", "US dot-com", "US shale", "Radio (RCA)"]
+    inv, debt, rev = [], [], []
+    for name in order:
+        rows = [r for r in SCALE if r["series"] == name]
+        if not rows:
+            continue
+        hl = name.startswith("AI")
+        with_inv = [r for r in rows if num(r, "invest_pct") is not None]
+        pk = max(with_inv, key=lambda r: num(r, "invest_pct")) if with_inv else None
+        at = next((r for r in rows if r["role"]), rows[-1])
+        short = name.replace(" and data centres", "")
+        inv.append(("%s, %s" % (short, pk["year"]) if pk else short, num(pk, "invest_pct") if pk else None,
+                    num(pk, "invest_pct_low") if pk else None, num(pk, "invest_pct_high") if pk else None, hl))
+        debt.append(("%s%s" % (at["year"], " (latest)" if hl else ""), num(at, "cum_debt_pct"), num(at, "cum_debt_pct_low"), num(at, "cum_debt_pct_high"), hl))
+        rev.append(("", num(at, "revenue_pct"), num(at, "revenue_pct_low"), num(at, "revenue_pct_high"), hl))
+    W, rowh, y0, lab, gap = 1180, 36, 122, 200, 92
+    pw = (W - lab - 2 * gap - 60) / 3.0
+    H = y0 + rowh * len(inv) + 108
+    s = Svg(W, H)
+    s.text(20, 28, "Against GDP, the AI buildout is mid-sized; what is small is the revenue it earns so far", 17, TEXT, weight="600")
+    s.text(20, 48, "Percent of that year's national GDP. Central estimate (dot) and low to high range (bar). Each panel has its own scale.", 12, TEXT2)
+    dot_range_panel(s, lab, y0, pw, rowh, inv, 10.0, (0, 2, 4, 6, 8, 10),
+                    "Investment in ONE year (the peak), % of GDP", suffix="%", missing="no investment series")
+    x2 = lab + pw + gap
+    dot_range_panel(s, x2, y0, pw, rowh, debt, 20.0, (0, 5, 10, 15, 20),
+                    "Debt raised over the whole boom, % of one year's GDP", suffix="%")
+    x3 = x2 + pw + gap
+    dot_range_panel(s, x3, y0, pw, rowh, rev, 8.0, (0, 2, 4, 6, 8),
+                    "Industry revenue, % of GDP", suffix="%")
+    s.text(x2 - 10, y0 - 8, "at break year", 10, TEXT2, "end")
+    s.text(20, H - 60, "Left: highest year of the boom. Middle and right: at each bubble's break year (the year beside each dot); AI at the latest date, 2026.", 11, TEXT2)
+    s.text(20, H - 44, "Investment is capital spending where available, otherwise capital raised: US railroads at par value (upper bound), utilities all public utilities, shale 29 producers only,", 11, TEXT2)
+    s.text(20, H - 28, "AI five hyperscalers worldwide over US GDP. AI debt is gross issuance since November 2022; AI revenue is the composite calendar-year estimate; 2026 GDP is an estimate.", 11, TEXT2)
+    s.text(20, H - 12, "Source: aggregate/scale_by_year.csv, built by aggregate/compute_scale.py from each folder's data.csv (nominal GDP rows).", 11, TEXT2)
+    s.text(W - 20, 28, "Figure 8", 13, TEXT2, "end", "600")
+    s.save("figure8_size_against_gdp.svg")
+
+
+
 if __name__ == "__main__":
     chart_timeline()
     chart_ai_absolute()
@@ -600,3 +645,5 @@ if __name__ == "__main__":
     if CUM:
         chart_cumulative_timeline()
         chart_cumulative_peaks()
+    if SCALE:
+        chart_scale()

@@ -8,7 +8,7 @@
 
 This report compares the debt raised to finance six company-based investment bubbles with the revenue those industries produced: British railways (1840s), US railroads (1865–1895), US electric utilities and radio (1920s), telecom and dot-com (1996–2002), US shale (2010–2016) and the AI data-centre buildout (2023–2026). The data are year-by-year figures from published sources, each with a low–high range, and off-balance-sheet debt is kept as a separate line.
 
-AI carries more debt relative to its revenue than any earlier bubble did at its peak. Public debt outstanding is about 6.2 times annualised AI revenue (range 3.9–13.3), against 3 to 5 times for railways and utilities. Over the whole boom AI has borrowed about 7 times what it has earned (3.5–10.5), against 0.06 to 0.9 times in the earlier cases. Two things differ from every earlier bubble: AI's ratios are falling, because revenue started near zero and is multiplying, and much of the debt is owed by companies with large income from other business.
+AI carries more debt relative to its revenue than any earlier bubble did at its peak. Public debt outstanding is about 6.2 times annualised AI revenue (range 3.9–13.3), against 3 to 5 times for railways and utilities. Over the whole boom AI has borrowed about 7 times what it has earned (3.5–10.5), against 0.06 to 0.9 times in the earlier cases. Against the size of the economy the buildout is mid-sized: investment was about 2.5% of GDP in 2026 (2.1–2.9), against about 7% in the railway booms and about 1% for telecom, and the debt raised so far is about 4.5% of GDP. What is small is AI's revenue, about 0.5% of GDP against 1.4% to 6% for the earlier industries. Two things differ from every earlier bubble: AI's ratios are falling, because revenue started near zero and is multiplying, and much of the debt is owed by companies with large income from other business.
 
 On how it is financed, the AI buildout resembles the late boom phase of the earlier bubbles, before any break. New financing is still accelerating; in the earlier cases the break came zero to three years after financing peaked. The level of debt to revenue did not predict the earlier busts. Revenue falling short of what the financing assumed did, and that has not been observed for AI. The findings depend on how AI revenue is defined and on estimates documented in each bubble's folder. This is not a forecast.
 
@@ -16,7 +16,7 @@ On how it is financed, the AI buildout resembles the late boom phase of the earl
 
 ## Key figures
 
-**The answer in two figures.** Figure 7 answers "is it like the earlier bubbles?": over its whole boom, AI has borrowed about 7 times what it has earned so far, against 0.06 to 0.9 times for the earlier bubbles at their break. Figure 4 answers "where is it on the timeline?": the earlier bubbles broke within zero to three years of their financing peak, and AI has not yet had one. Both figures are shown again, with their tables and caveats, in sections 14.2 and 13.2.
+**The answer in three figures.** Figure 7 answers "is it like the earlier bubbles?": over its whole boom, AI has borrowed about 7 times what it has earned so far, against 0.06 to 0.9 times for the earlier bubbles at their break. Figure 4 answers "where is it on the timeline?": the earlier bubbles broke within zero to three years of their financing peak, and AI has not yet had one. Figure 8 adds the scale of the buildout against GDP. All three are shown again, with their tables and caveats, in sections 14.2, 13.2 and 15.2.
 
 ![Cumulative debt against cumulative revenue at each bubble's break, and AI at the latest date](aggregate/charts/figure7_cumulative_at_peak.svg)
 
@@ -35,6 +35,12 @@ The report uses three debt-to-revenue ratios, and they give different numbers fo
 | Debt outstanding over one year's revenue | All debt owed, including debt from before the boom | Revenue of that year only | 4.8x | 6.2x | Figure 1, Tables 2–3 |
 
 AI is highest on all three. The gap is widest on the first because the earlier industries were already earning revenue when their boom began, and AI started near zero.
+
+Figure 7 shows how lopsided AI's financing is. Figure 8 shows how large the buildout is against the economy: investment of about 2.5% of GDP in 2026, a third of the railway peaks and about twice telecom's, with boom debt of about 4.5% of GDP. AI's revenue is the small number, at about 0.5% of GDP against 1.4% to 6% for the earlier industries.
+
+![Investment in the peak year, debt raised in the boom and industry revenue, each as a percentage of GDP](aggregate/charts/figure8_size_against_gdp.svg)
+
+**Figure 8.** Investment in the peak year, debt raised in the boom and industry revenue, each as a percentage of GDP. Repeated from section 15.2.
 
 ![Earlier bubbles lined up on their financing peak, with AI below on the same scale](aggregate/charts/figure4_timeline_by_bubble.svg)
 
@@ -95,6 +101,12 @@ Every section, figure and table has an id. Refer to them as "section 13.2", "Fig
   - [14.3 Year by year, by bubble](#section-14-3)
   - [14.4 How the estimates were made](#section-14-4)
   - [14.5 What this changes and what it confirms](#section-14-5)
+- [15. How big each buildout was: financing, debt and revenue against GDP](#section-15)
+  - [15.1 What is measured](#section-15-1)
+  - [15.2 The result](#section-15-2)
+  - [15.3 Year by year, by bubble](#section-15-3)
+  - [15.4 Cross-check against published figures](#section-15-4)
+  - [15.5 What this adds to the conclusion](#section-15-5)
 
 **Figures**
 
@@ -105,6 +117,7 @@ Every section, figure and table has an id. Refer to them as "section 13.2", "Fig
 - [Figure 5](#figure-5): AI debt raised, capital spending and revenue per year
 - [Figure 6](#figure-6): Cumulative debt over cumulative revenue by year of the boom
 - [Figure 7](#figure-7): Cumulative debt over cumulative revenue and over one year's revenue, at each break or peak year
+- [Figure 8](#figure-8): Investment in the peak year, debt raised in the boom and industry revenue, each as a percentage of GDP
 
 **Tables**
 
@@ -158,6 +171,16 @@ Every section, figure and table has an id. Refer to them as "section 13.2", "Fig
 - [Table 48](#table-48): AI 2023–2026 on Menlo's run-rate converted to calendar-year revenue, USD billion: cumulative debt against cumulative revenue, central (low–high)
 - [Table 49](#table-49): Memo: cumulative debt against cumulative revenue above the pre-boom level, central (low–high)
 - [Table 50](#table-50): The three debt-to-revenue ratios used in this report, with British railways and AI as examples (in Key figures, at the top)
+- [Table 51](#table-51): Size of each buildout against GDP: investment in the peak year, and debt and revenue at the break year (AI: latest), central (low–high)
+- [Table 52](#table-52): British railways against GDP by year (UK railways over UK GDP; amounts in GBP m). Investment = railway investment (Mitchell). Central (low–high)
+- [Table 53](#table-53): US railroads, first wave against GDP by year (US railroads over US GDP; amounts in USD m). Investment = debt + equity raised at par value (upper bound: includes watered stock). Central (low–high)
+- [Table 54](#table-54): US railroads, second wave against GDP by year (US railroads over US GDP; amounts in USD m). Investment = debt + equity raised at par value (upper bound: includes watered stock). Central (low–high)
+- [Table 55](#table-55): US electric utilities against GDP by year (US public utilities over US GNP; amounts in USD m). Investment = new capital of ALL public utilities (broader than electric). Central (low–high)
+- [Table 56](#table-56): Radio (RCA) against GDP by year (one company over US GNP; amounts in USD m). Investment = no investment series. Central (low–high)
+- [Table 57](#table-57): US telecom against GDP by year (US telecom carriers over US GDP; amounts in USD bn). Investment = carrier capital spending (Census). Central (low–high)
+- [Table 58](#table-58): US dot-com against GDP by year (US internet companies over US GDP; amounts in USD bn). Investment = venture capital + IPO proceeds. Central (low–high)
+- [Table 59](#table-59): US shale against GDP by year (29 producers over US GDP; amounts in USD bn). Investment = capital spending of 29 public producers (understates the sector). Central (low–high)
+- [Table 60](#table-60): AI and data centres against GDP by year (worldwide spending over US GDP; amounts in USD bn). Investment = capital spending of five hyperscalers (worldwide; excludes other builders). Central (low–high)
 
 <a id="section-1"></a>
 
@@ -1396,3 +1419,216 @@ Five limits apply to every figure in this section.
 - AI's debt is whole-company and whole-market debt, while its revenue is AI-attributable only (section 10). The cushion described in section 13.1, about $2.0tn of other revenue at the largest borrowers, is outside this ratio.
 - Estimates carry the result in several places: the British, utilities and shale debt figures rest on an estimated pre-boom stock, 43% of US railroad revenue to 1873 and 60% of utilities revenue to 1931 come from estimated years, and all AI revenue is estimated (Table 36, last column).
 - The earlier ratios are measured at a break that is known with hindsight; AI's is measured at an arbitrary date.
+
+<a id="section-15"></a>
+
+## 15. How big each buildout was: financing, debt and revenue against GDP
+
+<a id="section-15-1"></a>
+
+### 15.1 What is measured
+
+Sections 1 to 14 compare debt with the revenue of the industry being built. That shows how lopsided the financing is, but not how large the buildout is. This section divides the same yearly figures by the national economy of the day: investment in the year, debt raised during the boom, debt outstanding and industry revenue, each as a percentage of nominal GDP (GNP for the 1920s). GDP comes from the `nominal_gdp` rows of each folder's `data.csv`; the shares and their ranges are computed by `aggregate/compute_scale.py` and written to `aggregate/scale_by_year.csv`.
+
+"Investment" is capital spending where a series exists and capital raised where it does not, and the scope differs by bubble (the last column of Table 51 says which). Four of these bias the comparison and are stated here rather than hidden: US railroad capital is par value including watered stock, so its share is an upper bound; the utilities figure covers all public utilities, not only electric; the shale figure covers 29 public producers, not the sector; and the AI figure is the worldwide capital spending of five companies divided by US GDP, which overstates the US share but leaves out every other builder. GDP for 2026 is an estimate (the year is not complete), and nineteenth-century GDP is a reconstruction with a range of about 10%.
+
+<a id="section-15-2"></a>
+
+### 15.2 The result
+
+<a id="figure-8"></a>
+
+![Investment in the peak year, debt raised in the boom and industry revenue, each as a percentage of GDP](aggregate/charts/figure8_size_against_gdp.svg)
+
+**Figure 8.** Investment in the peak year, debt raised in the boom and industry revenue, each as a percentage of GDP.
+
+<a id="table-51"></a>
+
+**Table 51.** Size of each buildout against GDP: investment in the peak year, and debt and revenue at the break year (AI: latest), central (low–high)
+
+| Buildout | Peak year of investment | Investment in that year, % of GDP | Break year (AI: latest) | Debt raised in the boom to that year, % of GDP | Debt outstanding, % of GDP | Industry revenue, % of GDP | What "investment" is |
+|---|---|---|---|---|---|---|---|
+| British railways | 1847 | 7.27% (5.62–9.29) | 1847 | 4.13% (3.13–5.87) | 6.75% (5.95–8.25) | 1.41% (1.26–1.63) | railway investment (Mitchell) |
+| US railroads, first wave | 1873 | 6.99% (3.24–8.48) | 1873 | 15.89% (9.81–19.12) | 20.55% (15.32–23.51) | 5.89% (5.08–7.06) | debt + equity raised at par value (upper bound: includes watered stock) |
+| US railroads, second wave | 1881 | 7.36% (3.30–9.06) | 1884 | 11.33% (7.03–15.71) | 30.30% (24.79–34.68) | 6.42% (5.54–7.34) | debt + equity raised at par value (upper bound: includes watered stock) |
+| US electric utilities | 1930 | 2.62% (2.44–2.94) | 1931 | 6.06% (4.98–7.14) | 8.76% (7.56–10.04) | 2.52% (2.36–2.69) | new capital of ALL public utilities (broader than electric) |
+| Radio (RCA) | n/a | n/a | 1929 | 0.03% (0.03–0.03) | 0.03% (0.03–0.03) | 0.18% (0.17–0.18) | no investment series |
+| US telecom | 2000 | 1.11% (1.02–1.16) | 2001 | 3.49% (2.69–4.49) | 4.99% (4.45–6.05) | 2.85% (2.71–2.94) | carrier capital spending (Census) |
+| US dot-com | 2000 | 1.20% (0.60–1.46) | 2000 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.34% (0.29–0.56) | venture capital + IPO proceeds |
+| US shale | 2012 | 0.56% (0.54–0.58) | 2014 | 0.29% (0.19–0.56) | 0.65% (0.63–0.72) | 0.80% (0.78–0.83) | capital spending of 29 public producers (understates the sector) |
+| AI and data centres | 2026 | 2.47% (2.10–2.93) | 2026 | 4.46% (2.93–5.56) | 3.40% (2.74–4.98) | 0.47% (0.38–0.56) | capital spending of five hyperscalers (worldwide; excludes other builders) |
+
+Against the economy, the AI buildout is mid-sized (Figure 8, Table 51). Investment in 2026 is about 2.5% of GDP (2.1–2.9). The two railway booms ran at about 7% of GDP in their peak years, the 1920s utilities at about 2.6%, telecom and dot-com at about 1.1–1.2% each, and shale's 29 producers at about 0.6%. AI is therefore about a third of the railway peaks and roughly twice the telecom peak.
+
+Debt raised so far in the AI boom is about 4.5% of GDP (2.9–5.6). That is close to British railways in 1847 (4.1%) and telecom in 2001 (3.5%), below the 1920s utilities (6.1%) and well below the US railroad waves (11–16%). On debt outstanding the gap to US railroads is wider still: their bonded debt was 20–30% of GDP, against about 3.4% for AI (Tables 53, 54 and 60).
+
+What is small for AI is revenue. End-customer AI revenue in 2026 is about 0.47% of GDP (0.38–0.56). At their break years the earlier industries earned 1.4% (British railways), 5.9–6.4% (US railroads), 2.5% (utilities) and 2.9% (telecom) of GDP. This is the same fact that sections 1 and 14 show from the other side: AI's debt-to-revenue ratios are high not because its debt is unusually large for the economy, but because its revenue is still small.
+
+<a id="section-15-3"></a>
+
+### 15.3 Year by year, by bubble
+
+
+<a id="table-52"></a>
+
+**Table 52.** British railways against GDP by year (UK railways over UK GDP; amounts in GBP m). Investment = railway investment (Mitchell). Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 1844 | 1 | 506.0 | 5.0 | 0.99% (0.76–1.26) | n/a | 2.5 | 0.49% (0.00–1.40) | 3.63% (2.33–5.52) | 1.00% (0.89–1.16) |
+| 1845 | 2 | 537.0 | 13.1 | 2.44% (1.89–3.12) | n/a | 5.2 | 0.98% (0.39–2.05) | 3.93% (2.58–5.93) | 1.16% (1.03–1.34) |
+| 1846 | 3 | 580.0 | 30.0 | 5.17% (4.00–6.61) | n/a | 14.7 | 2.53% (1.59–4.21) | 5.27% (3.63–7.81) | 1.30% (1.16–1.51) |
+| 1847 (break) | 4 | 604.0 | 43.9 | 7.27% (5.62–9.29) | n/a | 24.9 | 4.13% (3.13–5.87) | 6.75% (5.95–8.25) | 1.41% (1.26–1.63) |
+| 1848 | 5 | 580.0 | 33.1 | 5.71% (4.41–7.29) | 0.50% (0.34–0.69) | 27.8 | 4.79% (3.70–6.72) | 7.53% (6.64–9.20) | 1.71% (1.53–1.98) |
+| 1849 | 6 | 588.0 | 24.8 | 4.22% (3.26–5.39) | 1.30% (0.89–1.81) | 35.5 | 6.03% (4.80–8.22) | 8.73% (7.70–10.67) | 2.01% (1.73–2.28) |
+| 1850 | 7 | 534.0 | 13.1 | 2.45% (1.90–3.13) | 0.78% (0.53–1.09) | 39.6 | 7.42% (5.97–10.01) | 10.39% (9.17–12.70) | 2.47% (2.14–2.80) |
+| 1851 | 8 | 565.0 | 9.9 | 1.75% (1.35–2.24) | 0.56% (0.38–0.78) | 42.8 | 7.58% (6.14–10.15) | 10.39% (9.16–12.70) | 2.65% (2.29–3.01) |
+| 1852 | 9 | 572.0 | 9.7 | 1.70% (1.31–2.17) | 0.94% (0.64–1.31) | 48.2 | 8.43% (6.89–11.17) | 11.20% (9.88–13.69) | 2.75% (2.37–3.11) |
+| 1853 | 10 | 646.0 | 10.2 | 1.58% (1.22–2.02) | 0.10% (0.07–0.15) | 48.9 | 7.57% (6.20–10.02) | 10.02% (8.84–12.25) | 2.79% (2.41–3.16) |
+| 1854 | 11 | 686.0 | 12.7 | 1.85% (1.43–2.37) | 0.86% (0.59–1.20) | 54.8 | 7.99% (6.60–10.49) | 10.30% (9.08–12.59) | 2.95% (2.55–3.34) |
+| 1855 | 12 | 707.0 | 11.3 | 1.60% (1.24–2.04) | 0.64% (0.43–0.88) | 59.3 | 8.39% (6.96–10.96) | 10.63% (9.37–12.99) | 3.04% (2.63–3.45) |
+
+<a id="table-53"></a>
+
+**Table 53.** US railroads, first wave against GDP by year (US railroads over US GDP; amounts in USD m). Investment = debt + equity raised at par value (upper bound: includes watered stock). Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 1868 | 1 | 8,261 | n/a | n/a | n/a | 100.2 | 1.21% (0.12–4.86) | 6.25% (3.84–12.56) | 4.11% (3.04–5.56) |
+| 1869 | 2 | 8,009 | n/a | n/a | n/a | 266.8 | 3.33% (1.01–7.44) | 8.53% (5.02–14.94) | 4.42% (3.42–5.65) |
+| 1870 | 3 | 7,899 | n/a | n/a | n/a | 496.6 | 6.29% (2.26–11.32) | 11.55% (6.33–18.92) | 4.76% (3.68–6.09) |
+| 1871 | 4 | 7,751 | 188.0 | 2.43% (0.85–3.27) | n/a | 767.0 | 9.90% (4.21–12.85) | 15.26% (10.56–17.92) | 5.20% (4.49–6.24) |
+| 1872 | 5 | 8,402 | 495.0 | 5.89% (2.70–7.17) | 3.90% (2.77–5.29) | 1,095 | 13.03% (7.55–15.90) | 17.98% (13.41–20.58) | 5.53% (4.78–6.64) |
+| 1873 (break) | 6 | 8,936 | 625.0 | 6.99% (3.24–8.48) | 3.64% (2.53–4.99) | 1,420 | 15.89% (9.81–19.12) | 20.55% (15.32–23.51) | 5.89% (5.08–7.06) |
+| 1874 | 7 | 8,659 | 437.0 | 5.05% (2.09–6.42) | 4.55% (3.16–6.24) | 1,814 | 20.95% (13.52–24.94) | 25.75% (19.20–29.47) | 6.01% (5.19–7.21) |
+| 1875 | 8 | 8,331 | 437.0 | 5.25% (2.10–6.76) | 2.75% (1.72–4.00) | 2,043 | 24.52% (15.92–29.07) | 29.52% (21.82–33.78) | 6.04% (5.21–7.24) |
+| 1876 | 9 | 8,482 | -190.0 | -2.24% (-2.04–1.96) | n/a | 1,749 | 20.62% (15.09–24.58) | 25.52% (20.88–29.21) | 5.86% (5.06–7.03) |
+| 1877 | 10 | 8,700 | 338.0 | 3.89% (0.52–4.32) | 1.03% (0.45–1.75) | 1,839 | 21.14% (15.56–25.15) | 25.92% (21.21–29.66) | 5.43% (4.69–6.51) |
+| 1878 | 11 | 8,555 | -34.0 | -0.40% (-1.12–0.49) | 0.49% (0.01–1.08) | 1,881 | 21.99% (16.22–26.14) | 26.85% (21.97–30.73) | 5.73% (4.95–6.87) |
+
+<a id="table-54"></a>
+
+**Table 54.** US railroads, second wave against GDP by year (US railroads over US GDP; amounts in USD m). Investment = debt + equity raised at par value (upper bound: includes watered stock). Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 1879 | 1 | 9,555 | 100.0 | 1.05% (-0.12–2.01) | 0.23% (-0.15–0.70) | 22.0 | 0.23% (-2.65–3.74) | 24.27% (19.86–27.78) | 5.49% (4.75–6.59) |
+| 1880 | 2 | 10,592 | 530.0 | 5.00% (2.03–6.41) | 1.99% (1.21–2.94) | 233.0 | 2.20% (-0.76–5.65) | 23.89% (19.54–27.34) | 5.79% (5.00–6.62) |
+| 1881 | 3 | 11,902 | 876.0 | 7.36% (3.30–9.06) | 2.92% (1.93–4.14) | 581.0 | 4.88% (1.71–8.37) | 24.18% (19.78–27.67) | 5.89% (5.09–6.74) |
+| 1882 | 4 | 12,519 | 738.0 | 5.90% (2.45–7.48) | 2.85% (1.85–4.07) | 938.0 | 7.49% (3.96–11.23) | 25.84% (21.14–29.57) | 6.15% (5.31–7.04) |
+| 1883 | 5 | 12,640 | 461.0 | 3.65% (1.18–5.04) | 2.10% (1.24–3.14) | 1,203 | 9.52% (5.64–13.52) | 27.69% (22.66–31.69) | 6.51% (5.62–7.45) |
+| 1884 (break) | 6 | 12,107 | 199.0 | 1.64% (0.03–2.88) | 1.40% (0.67–2.29) | 1,372 | 11.33% (7.03–15.71) | 30.30% (24.79–34.68) | 6.42% (5.54–7.34) |
+| 1885 | 7 | 11,925 | 166.0 | 1.39% (-0.14–2.64) | 0.81% (0.19–1.56) | 1,468 | 12.31% (7.80–16.87) | 31.57% (25.83–36.13) | 6.47% (5.59–7.41) |
+| 1886 | 8 | 12,549 | 321.0 | 2.56% (0.51–3.93) | 0.93% (0.30–1.71) | 1,585 | 12.63% (8.17–17.10) | 30.93% (25.31–35.40) | 6.61% (5.70–7.56) |
+| 1887 | 9 | 13,565 | 510.0 | 3.76% (1.18–5.24) | 2.24% (1.31–3.38) | 1,889 | 13.93% (9.39–18.38) | 30.86% (25.25–35.32) | 6.93% (5.98–7.93) |
+| 1888 | 10 | 14,332 | 696.0 | 4.86% (1.76–6.49) | 3.06% (1.92–4.44) | 2,327 | 16.24% (11.39–20.90) | 32.26% (26.40–36.92) | 6.70% (5.78–7.67) |
+| 1889 | 11 | 14,338 | 311.0 | 2.17% (0.26–3.54) | 1.42% (0.64–2.38) | 2,531 | 17.65% (12.55–22.52) | 33.67% (27.55–38.54) | 6.99% (6.04–8.00) |
+| 1890 | 12 | 15,607 | 442.0 | 2.83% (0.66–4.23) | 1.77% (0.93–2.81) | 2,808 | 17.99% (12.87–22.72) | 32.71% (26.65–37.43) | 7.03% (6.13–7.97) |
+
+<a id="table-55"></a>
+
+**Table 55.** US electric utilities against GDP by year (US public utilities over US GNP; amounts in USD m). Investment = new capital of ALL public utilities (broader than electric). Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 1922 | 1 | 74,100 | 980.4 | 1.32% (0.88–1.53) | n/a | 344.2 | 0.46% (0.25–0.70) | 3.23% (2.81–3.76) | 1.21% (1.12–1.31) |
+| 1923 | 2 | 85,100 | 1,138 | 1.34% (0.89–1.55) | n/a | 743.9 | 0.87% (0.22–1.72) | 3.28% (2.44–4.38) | 1.20% (1.06–1.35) |
+| 1924 | 3 | 84,700 | 1,530 | 1.81% (1.20–2.09) | n/a | 1,281 | 1.51% (0.76–2.46) | 3.93% (3.00–5.14) | 1.38% (1.22–1.55) |
+| 1925 | 4 | 93,100 | 1,481 | 1.59% (1.44–1.84) | 1.08% (0.85–1.39) | 1,801 | 1.93% (1.18–2.89) | 4.13% (3.21–5.32) | 1.43% (1.28–1.60) |
+| 1926 | 5 | 97,000 | 1,598 | 1.65% (1.49–1.91) | 1.17% (0.93–1.49) | 2,362 | 2.44% (1.63–3.45) | 4.55% (3.58–5.78) | 1.57% (1.46–1.68) |
+| 1927 | 6 | 94,900 | 2,065 | 2.18% (1.97–2.52) | 1.49% (1.17–1.91) | 3,087 | 3.25% (2.71–3.91) | 5.41% (4.71–6.30) | 1.78% (1.66–1.91) |
+| 1928 | 7 | 97,000 | 1,812 | 1.87% (1.69–2.16) | 0.83% (0.58–1.17) | 3,421 | 3.53% (2.73–4.51) | 5.64% (4.69–6.85) | 1.84% (1.68–2.01) |
+| 1929 | 8 | 103,100 | 1,932 | 1.87% (1.75–2.10) | 0.49% (0.26–0.78) | 3,629 | 3.52% (2.83–4.34) | 5.51% (4.72–6.47) | 1.83% (1.70–1.96) |
+| 1930 | 9 | 90,400 | 2,365 | 2.62% (2.44–2.94) | 1.74% (1.40–2.17) | 4,278 | 4.73% (3.87–5.76) | 7.00% (6.02–8.19) | 2.20% (2.12–2.29) |
+| 1931 (break) | 10 | 75,800 | 948.6 | 1.25% (1.17–1.40) | 1.00% (0.83–1.21) | 4,592 | 6.06% (4.98–7.14) | 8.76% (7.56–10.04) | 2.52% (2.36–2.69) |
+| 1932 | 11 | 58,000 | 274.4 | 0.47% (0.44–0.53) | 0.44% (0.38–0.48) | 4,698 | 8.10% (7.05–9.33) | 11.63% (10.41–13.12) | 3.16% (3.04–3.29) |
+
+<a id="table-56"></a>
+
+**Table 56.** Radio (RCA) against GDP by year (one company over US GNP; amounts in USD m). Investment = no investment series. Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 1921 | 1 | 69,600 | n/a | n/a | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.01% (0.01–0.01) |
+| 1922 | 2 | 74,100 | n/a | n/a | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.02% (0.02–0.02) |
+| 1923 | 3 | 85,100 | n/a | n/a | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.03% (0.03–0.03) |
+| 1924 | 4 | 84,700 | n/a | n/a | 0.00% (0.00–0.00) | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.06% (0.06–0.07) |
+| 1925 | 5 | 93,100 | n/a | n/a | 0.00% (0.00–0.00) | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.05% (0.05–0.06) |
+| 1926 | 6 | 97,000 | n/a | n/a | 0.00% (0.00–0.00) | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.06% (0.06–0.07) |
+| 1927 | 7 | 94,900 | n/a | n/a | 0.00% (0.00–0.00) | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.07% (0.06–0.07) |
+| 1928 | 8 | 97,000 | n/a | n/a | 0.00% (0.00–0.00) | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.11% (0.10–0.11) |
+| 1929 (peak) | 9 | 103,100 | n/a | n/a | 0.03% (0.03–0.03) | 34.7 | 0.03% (0.03–0.03) | 0.03% (0.03–0.03) | 0.18% (0.17–0.18) |
+| 1930 | 10 | 90,400 | n/a | n/a | n/a | 11.0 | 0.01% (0.01–0.03) | 0.01% (0.01–0.03) | 0.15% (0.15–0.16) |
+| 1931 | 11 | 75,800 | n/a | n/a | n/a | 4.6 | 0.01% (0.01–0.03) | 0.01% (0.01–0.03) | 0.14% (0.13–0.14) |
+| 1932 | 12 | 58,000 | n/a | n/a | 0.01% (0.01–0.01) | 9.2 | 0.02% (0.02–0.02) | 0.02% (0.02–0.02) | 0.12% (0.11–0.12) |
+| 1933 | 13 | 55,600 | n/a | n/a | n/a | 9.1 | 0.02% (0.02–0.02) | 0.02% (0.02–0.02) | 0.11% (0.11–0.12) |
+
+<a id="table-57"></a>
+
+**Table 57.** US telecom against GDP by year (US telecom carriers over US GDP; amounts in USD bn). Investment = carrier capital spending (Census). Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 1996 | 1 | 8,073 | 47.7 | 0.59% (0.54–0.62) | 0.15% (0.05–0.28) | 12.0 | 0.15% (0.05–0.28) | 2.12% (1.89–2.56) | 2.62% (2.52–2.73) |
+| 1997 | 2 | 8,578 | 57.0 | 0.66% (0.61–0.70) | 0.36% (0.27–0.49) | 43.2 | 0.50% (0.31–0.74) | 2.36% (2.10–2.86) | 2.70% (2.59–2.80) |
+| 1998 | 3 | 9,063 | 65.1 | 0.72% (0.66–0.75) | 0.47% (0.37–0.59) | 85.4 | 0.94% (0.67–1.29) | 2.70% (2.40–3.27) | 2.72% (2.61–2.83) |
+| 1999 | 4 | 9,631 | 84.4 | 0.88% (0.81–0.92) | 1.17% (0.93–1.48) | 198.0 | 2.06% (1.55–2.69) | 3.71% (3.30–4.49) | 2.79% (2.65–2.87) |
+| 2000 | 5 | 10,251 | 113.3 | 1.11% (1.02–1.16) | 1.21% (0.96–1.53) | 322.4 | 3.14% (2.42–4.06) | 4.69% (4.18–5.69) | 2.86% (2.71–2.94) |
+| 2001 (break) | 6 | 10,582 | 105.2 | 0.99% (0.92–1.04) | 0.44% (0.35–0.56) | 369.0 | 3.49% (2.69–4.49) | 4.99% (4.45–6.05) | 2.85% (2.71–2.94) |
+| 2002 | 7 | 10,929 | n/a | n/a | -0.23% (-0.63–-0.09) | 343.9 | 3.15% (1.97–4.26) | 4.60% (3.77–5.58) | 2.69% (2.56–2.77) |
+| 2003 | 8 | 11,456 | n/a | n/a | -0.99% (-1.17–-0.75) | 231.0 | 2.02% (0.71–3.31) | 3.40% (2.76–4.13) | 2.51% (2.27–2.73) |
+
+<a id="table-58"></a>
+
+**Table 58.** US dot-com against GDP by year (US internet companies over US GDP; amounts in USD bn). Investment = venture capital + IPO proceeds. Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 1995 | 1 | 7,640 | 11.7 | 0.15% (0.08–0.19) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.00% (0.00–0.01) |
+| 1996 | 2 | 8,073 | 20.4 | 0.25% (0.12–0.31) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.01% (0.01–0.02) |
+| 1997 | 3 | 8,578 | 13.8 | 0.16% (0.08–0.20) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.04% (0.02–0.07) |
+| 1998 | 4 | 9,063 | 20.0 | 0.22% (0.11–0.27) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.07% (0.06–0.12) |
+| 1999 | 5 | 9,631 | 76.0 | 0.79% (0.39–0.96) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.19% (0.16–0.31) |
+| 2000 (break) | 6 | 10,251 | 123.2 | 1.20% (0.60–1.46) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.34% (0.29–0.56) |
+| 2001 | 7 | 10,582 | 32.4 | 0.31% (0.15–0.37) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.39% (0.33–0.63) |
+| 2002 | 8 | 10,929 | 14.1 | 0.13% (0.06–0.16) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.46% (0.39–0.75) |
+| 2003 | 9 | 11,456 | 11.6 | 0.10% (0.05–0.12) | n/a | 0.0 | 0.00% (0.00–0.00) | 0.00% (0.00–0.00) | 0.55% (0.46–0.89) |
+
+<a id="table-59"></a>
+
+**Table 59.** US shale against GDP by year (29 producers over US GDP; amounts in USD bn). Investment = capital spending of 29 public producers (understates the sector). Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 2010 | 1 | 15,049 | 67.9 | 0.45% (0.44–0.47) | n/a | 8.3 | 0.06% (0.00–0.10) | 0.48% (0.47–0.54) | 0.85% (0.46–0.87) |
+| 2011 | 2 | 15,600 | 73.8 | 0.47% (0.46–0.49) | 0.04% (0.02–0.10) | 13.8 | 0.09% (0.02–0.20) | 0.50% (0.49–0.56) | 0.77% (0.42–0.80) |
+| 2012 | 3 | 16,254 | 91.1 | 0.56% (0.54–0.58) | 0.12% (0.11–0.19) | 33.9 | 0.21% (0.13–0.38) | 0.61% (0.59–0.67) | 0.69% (0.55–0.71) |
+| 2013 | 4 | 16,881 | 83.2 | 0.49% (0.48–0.51) | 0.02% (0.01–0.08) | 37.2 | 0.22% (0.13–0.44) | 0.60% (0.59–0.67) | 0.77% (0.61–0.79) |
+| 2014 (break) | 5 | 17,608 | 96.3 | 0.55% (0.53–0.56) | 0.07% (0.06–0.13) | 50.2 | 0.29% (0.19–0.56) | 0.65% (0.63–0.72) | 0.80% (0.78–0.83) |
+| 2015 | 6 | 18,295 | 61.9 | 0.34% (0.33–0.35) | 0.03% (0.02–0.09) | 56.3 | 0.31% (0.21–0.62) | 0.66% (0.64–0.73) | 0.45% (0.43–0.46) |
+| 2016 | 7 | 18,805 | 39.3 | 0.21% (0.20–0.22) | -0.02% (-0.03–0.03) | 52.0 | 0.28% (0.17–0.64) | 0.62% (0.60–0.69) | 0.35% (0.34–0.36) |
+| 2017 | 8 | 19,612 | 51.8 | 0.26% (0.26–0.27) | -0.00% (-0.01–0.05) | 51.2 | 0.26% (0.15–0.66) | 0.59% (0.57–0.66) | 0.45% (0.44–0.47) |
+| 2018 | 9 | 20,656 | 63.8 | 0.31% (0.30–0.32) | -0.00% (-0.01–0.05) | 51.1 | 0.25% (0.13–0.67) | 0.56% (0.54–0.62) | 0.58% (0.56–0.60) |
+
+<a id="table-60"></a>
+
+**Table 60.** AI and data centres against GDP by year (worldwide spending over US GDP; amounts in USD bn). Investment = capital spending of five hyperscalers (worldwide; excludes other builders). Central (low–high)
+
+| Year | Year of boom | GDP | Investment in year | Investment, % of GDP | Debt raised in year, % of GDP | Cumulative debt raised in boom | Cumulative debt, % of GDP | Debt outstanding, % of GDP | Revenue, % of GDP |
+|---|---|---|---|---|---|---|---|---|---|
+| 2023 | 1 | 27,826 | 161.3 | 0.58% (0.53–0.60) | 0.47% (0.41–0.58) | 155.0 | 0.56% (0.48–0.71) | n/a | 0.01% (0.01–0.02) |
+| 2024 | 2 | 29,381 | 260.4 | 0.89% (0.83–0.91) | 0.68% (0.59–0.86) | 355.0 | 1.21% (1.04–1.53) | n/a | 0.04% (0.03–0.06) |
+| 2025 | 3 | 30,861 | 448.2 | 1.45% (1.32–1.49) | 1.33% (0.64–1.60) | 765.0 | 2.48% (1.64–3.06) | n/a | 0.13% (0.11–0.25) |
+| 2026 (latest) | 4 | 32,400 | 800.0 | 2.47% (2.10–2.93) | 2.10% (1.37–2.65) | 1,445 | 4.46% (2.93–5.56) | 3.40% (2.74–4.98) | 0.47% (0.38–0.56) |
+
+<a id="section-15-4"></a>
+
+### 15.4 Cross-check against published figures
+
+The shares agree with the published comparisons recorded in section 8 (Table 29) where the definitions match. British railway investment at 7.3% of GDP in 1847 is Mitchell's figure as cited by Odlyzko and by Campbell (section 2). Telecom capital spending at 1.1% of GDP in 2000 matches the roughly 1.1% a year that Van Nieuwerburgh gives for telecom. For US railroads the 7% here is a peak year on par-value capital raised; published figures run from about 2.2% (a twenty-year average) to about 5–6% (early-1870s peak), so 7% should be read as an upper bound. For AI, Van Nieuwerburgh's 3.63% a year is a projection for 2025–2032 on his own scope; the 2.5% here is 2026 guidance for five hyperscalers only, so the two are not like for like.
+
+<a id="section-15-5"></a>
+
+### 15.5 What this adds to the conclusion
+
+Scale changes how the debt ratios in sections 1, 13 and 14 should be read. The AI buildout is not, so far, large relative to the economy by the standard of the railway booms: its investment is about a third of theirs as a share of GDP, and its boom debt is about a third of the US railroads' (4.5% against 11–16%). A break in AI financing would therefore start from a smaller base relative to GDP than the railroad panics did, and from a base similar to telecom in 2001. Three cautions apply. Investment and debt are still rising every year (Figure 5), so these shares are a snapshot of 2026 and not a peak. The off-balance-sheet commitments of the largest firms (about $3,087bn, Table 26) are nearly 10% of GDP on their own and are not in the debt figure. And the financial system is larger and more leveraged relative to GDP than in the nineteenth century, so shares of GDP are not a measure of how far losses would spread.

@@ -56,11 +56,14 @@ This is a description of how the buildout is financed relative to past cases. It
 │   ├── compute_ratios.py                Builds every ratio and range from the six data files
 │   ├── make_charts.py                   Draws the report's figures as SVG
 │   ├── cumulative_lib.py                Shared helper for the per-folder cumulative builds
+│   ├── build_html.py                    Builds html/index.html from the report
 │   ├── ratios_by_year.csv               Ratios per bubble and year, with low/high
 │   ├── peak_summary.csv                 Ratios at each peak, bust and sensitivity case
 │   ├── cumulative_by_year.csv           Cumulative debt and revenue per boom year
 │   ├── report_tables.md                 The same numbers as Markdown tables
 │   └── charts/                          figure1_… to figure7_….svg
+├── html/
+│   └── index.html                       The report as one self-contained web page
 ├── 00-prior-work/
 │   └── notes.md                         Who has done similar comparisons, and what is new here
 └── 01-… to 06-…/                        One folder per bubble
@@ -103,7 +106,11 @@ python3 aggregate/compute_ratios.py
 python3 aggregate/make_charts.py
 ```
 
-The first script selects named rows from the six `data.csv` files (it stops if a selection does not match exactly one row), computes the ratios with their ranges and writes the CSV and Markdown tables in `aggregate/`. The second draws the figures from those tables. The report's tables are taken from that output.
+```bash
+python3 aggregate/build_html.py
+```
+
+The first script selects named rows from the six `data.csv` files (it stops if a selection does not match exactly one row), computes the ratios with their ranges and writes the CSV and Markdown tables in `aggregate/`. The second draws the figures from those tables. The report's tables are taken from that output. The third rebuilds the HTML version of the report in `html/`.
 
 ## 7. Method in brief
 
@@ -135,4 +142,4 @@ Full citations with URLs are in each folder's `notes.md` and `data.csv`.
 
 Work in progress. Corrections, better sources and additional bubbles (canals, 1920s automobiles, cleantech) are welcome: open an issue naming the section, table or figure id and the row in the relevant `data.csv`.
 
-No licence has been chosen yet. The underlying figures belong to their original sources; check each source's terms before republishing long series.
+Licence: [CC0 1.0 Universal](LICENSE). The analysis, scripts, charts and compiled tables in this repository are dedicated to the public domain. The underlying figures come from the original sources cited in each folder; CC0 covers this project's own work, not those sources, so check each source's terms before republishing long series.

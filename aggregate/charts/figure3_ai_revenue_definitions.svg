@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 448" width="860" height="448" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="860" height="448" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">The revenue definition decides whether AI looks extreme</text>
+<text x="20.0" y="48.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">AI public debt outstanding (about $1,100bn) divided by six different measures of 2026 revenue.</text>
+<text x="300.0" y="86.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Debt outstanding / revenue</text>
+<rect x="383.3" y="112.0" width="55.6" height="240.0" fill="#f1f1f1" rx="0" opacity="1"/>
+<text x="411.1" y="382.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">earlier bubbles at peak: 3–5x</text>
+<line x1="300.0" y1="112.0" x2="300.0" y2="352.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="butt"/>
+<text x="300.0" y="367.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0x</text>
+<line x1="383.3" y1="112.0" x2="383.3" y2="352.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="383.3" y="367.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">3x</text>
+<line x1="466.7" y1="112.0" x2="466.7" y2="352.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="466.7" y="367.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">6x</text>
+<line x1="550.0" y1="112.0" x2="550.0" y2="352.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="550.0" y="367.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">9x</text>
+<line x1="633.3" y1="112.0" x2="633.3" y2="352.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="633.3" y="367.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">12x</text>
+<line x1="716.7" y1="112.0" x2="716.7" y2="352.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="716.7" y="367.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">15x</text>
+<line x1="800.0" y1="112.0" x2="800.0" y2="352.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="800.0" y="367.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">18x</text>
+<text x="290.0" y="136.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">OpenAI + Anthropic run-rate</text>
+<line x1="447.1" y1="132.0" x2="793.8" y2="132.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="591.0" cy="132.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="437.1" y="136.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">10.5x</text>
+<text x="290.0" y="176.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Calendar-2026 revenue (estimate)</text>
+<line x1="492.3" y1="172.0" x2="793.8" y2="172.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="577.8" cy="172.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="482.3" y="176.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">10.0x</text>
+<text x="290.0" y="216.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Gen-AI market run-rate (Exponential View)</text>
+<line x1="425.0" y1="212.0" x2="641.9" y2="212.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="474.6" cy="212.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="651.9" y="216.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">6.3x</text>
+<text x="290.0" y="256.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">Menlo enterprise AI spend, run-rate</text>
+<line x1="408.7" y1="252.0" x2="670.4" y2="252.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="472.8" cy="252.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="680.4" y="256.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">6.2x</text>
+<text x="290.0" y="296.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Menlo incl. model-building spend</text>
+<line x1="368.5" y1="292.0" x2="540.2" y2="292.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="409.4" cy="292.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="550.2" y="296.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">3.9x</text>
+<text x="290.0" y="336.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Total revenue of five hyperscalers</text>
+<line x1="312.5" y1="332.0" x2="322.2" y2="332.0" stroke="#8a8a8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="315.3" cy="332.0" r="6" fill="#8a8a8a" stroke="#ffffff" stroke-width="2"/>
+<text x="332.2" y="336.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">0.55x</text>
+<text x="20.0" y="420.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">The highlighted row is the definition used in the report's headline. Total hyperscaler revenue includes all their non-AI business.</text>
+<text x="20.0" y="436.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Source: aggregate/peak_summary.csv (sensitivity rows).</text>
+<text x="840.0" y="28.0" font-size="13" fill="#666666" text-anchor="end" font-weight="600">Figure 3</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="430" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">AI: borrowing and capital spending are still rising every year</text>
+<text x="20.0" y="48.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">USD billion per year. The financing peak that preceded every earlier break has not appeared.</text>
+<rect x="20.0" y="63.0" width="12.0" height="12.0" fill="#257de0" rx="2" opacity="1"/>
+<text x="38.0" y="73.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Debt raised (Fed)</text>
+<rect x="162.2" y="63.0" width="12.0" height="12.0" fill="#f47230" rx="2" opacity="1"/>
+<text x="180.2" y="73.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Capital spending, five hyperscalers</text>
+<rect x="423.2" y="63.0" width="12.0" height="12.0" fill="#00b894" rx="2" opacity="1"/>
+<text x="441.2" y="73.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Revenue (Menlo, annualised run-rate)</text>
+<line x1="60.0" y1="346.0" x2="740.0" y2="346.0" stroke="#bdbdbd" stroke-width="1" stroke-linecap="butt"/>
+<text x="52.0" y="350.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="60.0" y1="283.5" x2="740.0" y2="283.5" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="52.0" y="287.5" font-size="11" fill="#666666" text-anchor="end" font-weight="400">250</text>
+<line x1="60.0" y1="221.0" x2="740.0" y2="221.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="52.0" y="225.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">500</text>
+<line x1="60.0" y1="158.5" x2="740.0" y2="158.5" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="52.0" y="162.5" font-size="11" fill="#666666" text-anchor="end" font-weight="400">750</text>
+<line x1="60.0" y1="96.0" x2="740.0" y2="96.0" stroke="#e4e4e4" stroke-width="1" stroke-linecap="butt"/>
+<text x="52.0" y="100.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">1000</text>
+<text x="145.0" y="364.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">2023</text>
+<rect x="77.0" y="313.5" width="44.0" height="32.5" fill="#257de0" rx="3" opacity="1"/>
+<rect x="77.0" y="343.0" width="44.0" height="3.0" fill="#257de0" rx="0" opacity="1"/>
+<line x1="99.0" y1="306.0" x2="99.0" y2="317.2" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="94.0" y1="306.0" x2="104.0" y2="306.0" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="94.0" y1="317.2" x2="104.0" y2="317.2" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="99.0" y="301.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">130</text>
+<rect x="123.0" y="305.7" width="44.0" height="40.3" fill="#f47230" rx="3" opacity="1"/>
+<rect x="123.0" y="343.0" width="44.0" height="3.0" fill="#f47230" rx="0" opacity="1"/>
+<text x="145.0" y="300.7" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">161</text>
+<rect x="169.0" y="345.6" width="44.0" height="0.4" fill="#00b894" rx="3" opacity="1"/>
+<rect x="169.0" y="343.0" width="44.0" height="3.0" fill="#00b894" rx="0" opacity="1"/>
+<text x="191.0" y="340.6" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">1.7</text>
+<text x="315.0" y="364.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">2024</text>
+<rect x="247.0" y="296.0" width="44.0" height="50.0" fill="#257de0" rx="3" opacity="1"/>
+<rect x="247.0" y="343.0" width="44.0" height="3.0" fill="#257de0" rx="0" opacity="1"/>
+<line x1="269.0" y1="283.5" x2="269.0" y2="302.2" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="264.0" y1="283.5" x2="274.0" y2="283.5" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="264.0" y1="302.2" x2="274.0" y2="302.2" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="269.0" y="278.5" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">200</text>
+<rect x="293.0" y="280.9" width="44.0" height="65.1" fill="#f47230" rx="3" opacity="1"/>
+<rect x="293.0" y="343.0" width="44.0" height="3.0" fill="#f47230" rx="0" opacity="1"/>
+<text x="315.0" y="275.9" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">260</text>
+<rect x="339.0" y="343.9" width="44.0" height="2.1" fill="#00b894" rx="3" opacity="1"/>
+<rect x="339.0" y="343.0" width="44.0" height="3.0" fill="#00b894" rx="0" opacity="1"/>
+<text x="361.0" y="338.9" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">8.5</text>
+<text x="485.0" y="364.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">2025</text>
+<rect x="417.0" y="243.5" width="44.0" height="102.5" fill="#257de0" rx="3" opacity="1"/>
+<rect x="417.0" y="343.0" width="44.0" height="3.0" fill="#257de0" rx="0" opacity="1"/>
+<line x1="439.0" y1="223.5" x2="439.0" y2="296.0" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="434.0" y1="223.5" x2="444.0" y2="223.5" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="434.0" y1="296.0" x2="444.0" y2="296.0" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="439.0" y="218.5" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">410</text>
+<rect x="463.0" y="233.9" width="44.0" height="112.1" fill="#f47230" rx="3" opacity="1"/>
+<rect x="463.0" y="343.0" width="44.0" height="3.0" fill="#f47230" rx="0" opacity="1"/>
+<text x="485.0" y="228.9" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">448</text>
+<rect x="509.0" y="337.8" width="44.0" height="8.2" fill="#00b894" rx="3" opacity="1"/>
+<rect x="509.0" y="343.0" width="44.0" height="3.0" fill="#00b894" rx="0" opacity="1"/>
+<text x="531.0" y="332.8" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">33.0</text>
+<text x="655.0" y="364.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">2026</text>
+<rect x="587.0" y="176.0" width="44.0" height="170.0" fill="#257de0" rx="3" opacity="1"/>
+<rect x="587.0" y="343.0" width="44.0" height="3.0" fill="#257de0" rx="0" opacity="1"/>
+<line x1="609.0" y1="133.5" x2="609.0" y2="233.5" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="604.0" y1="133.5" x2="614.0" y2="133.5" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="604.0" y1="233.5" x2="614.0" y2="233.5" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="609.0" y="128.5" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">680</text>
+<rect x="633.0" y="146.0" width="44.0" height="200.0" fill="#f47230" rx="3" opacity="1"/>
+<rect x="633.0" y="343.0" width="44.0" height="3.0" fill="#f47230" rx="0" opacity="1"/>
+<line x1="655.0" y1="111.0" x2="655.0" y2="173.5" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="650.0" y1="111.0" x2="660.0" y2="111.0" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="650.0" y1="173.5" x2="660.0" y2="173.5" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="655.0" y="106.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">800</text>
+<rect x="679.0" y="301.8" width="44.0" height="44.2" fill="#00b894" rx="3" opacity="1"/>
+<rect x="679.0" y="343.0" width="44.0" height="3.0" fill="#00b894" rx="0" opacity="1"/>
+<line x1="701.0" y1="288.5" x2="701.0" y2="316.0" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="696.0" y1="288.5" x2="706.0" y2="288.5" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="696.0" y1="316.0" x2="706.0" y2="316.0" stroke="#191919" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="701.0" y="283.5" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">177</text>
+<text x="20.0" y="386.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Whiskers show the low to high range where it is wide. 2026: debt covers January to October only; capital spending is company guidance;</text>
+<text x="20.0" y="402.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">revenue is the September 2026 annualised run-rate, not calendar-year revenue. Debt values are 'about' figures read from the Fed's description.</text>
+<text x="20.0" y="418.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Source: Federal Reserve FSR Nov 2026 Box 2.2; Epoch AI; Menlo Ventures 2026. Data: aggregate/ratios_by_year.csv.</text>
+<text x="740.0" y="28.0" font-size="13" fill="#666666" text-anchor="end" font-weight="600">Figure 5</text>
+</svg>

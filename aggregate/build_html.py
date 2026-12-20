@@ -225,9 +225,16 @@ tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
 :target{animation:flash 1.6s ease-out}
 @keyframes flash{from{background:#fff3c4}to{background:transparent}}
 .meta{color:var(--ink2);font-size:13.5px;margin:-8px 0 22px}
+.repo{margin:0 0 24px;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--soft);font-size:14.5px}
+.repo p{margin:0;max-width:none}
+nav .src{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+nav .src a{color:var(--accent);font-weight:500}
 @media (max-width:900px){.layout{display:block}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);max-height:46vh}main{padding:24px 18px 72px}h1{font-size:27px}}
 @media print{nav{display:none}.layout{display:block}.scroll{max-height:none;overflow:visible}table{font-size:9px}th,td{white-space:normal}}
 """
+
+
+REPO_URL = "https://github.com/cookieresearch/bubble-debt-to-revenue-analysis"
 
 
 def main():
@@ -237,12 +244,17 @@ def main():
     nav = ['<nav aria-label="Contents"><p class="t">Contents</p><ol>']
     for level, hid, text in toc:
         nav.append('<li class="l%d"><a href="#%s">%s</a></li>' % (level, hid, inline(text)))
-    nav.append("</ol></nav>")
+    nav.append('</ol><p class="src"><a href="%s">Raw data and scripts on GitHub</a></p></nav>' % REPO_URL)
     # the body's first element is the <h1>; put the provenance line right after it
     meta = ('<p class="meta">HTML version of <a href="../Bubble%20debt%20to%20revenue%20analysis.md">'
             "Bubble debt to revenue analysis.md</a>, built by <code>aggregate/build_html.py</code>. "
             "Tables scroll sideways; every section, table and figure has an id you can link to.</p>")
-    body = body.replace("</h1>", "</h1>\n" + meta, 1)
+    repo = ('<aside class="repo"><p><strong>All raw data is in the repository.</strong> '
+            'Every figure in this report comes from the year-by-year data files, source notes and scripts at '
+            '<a href="%s">github.com/cookieresearch/bubble-debt-to-revenue-analysis</a>: '
+            "one folder per bubble with <code>data.csv</code> (values, ranges and sources) and <code>notes.md</code>, "
+            "plus the scripts that compute the ratios and draw the charts.</p></aside>" % REPO_URL)
+    body = body.replace("</h1>", "</h1>\n" + meta + "\n" + repo, 1)
     page = ("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
             "<title>%s</title>\n<style>%s</style>\n</head>\n<body>\n<div class=\"layout\">\n%s\n<main>\n%s\n</main>\n</div>\n</body>\n</html>\n"
